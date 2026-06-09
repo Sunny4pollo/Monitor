@@ -34,7 +34,7 @@ python --version
 
 ```bash
 git clone https://github.com/Sunny4pollo/currency-monitor.git
-cd currency-monitor
+cd Monitor
 ```
 
 Nenhuma etapa adicional de configuração é necessária.
@@ -44,7 +44,7 @@ Nenhuma etapa adicional de configuração é necessária.
 ## Uso
 
 ```bash
-python monitor_cotacoes.py
+python Monitor.py
 ```
 
 O script não aceita argumentos — a consulta é sempre executada para os três pares de moeda configurados (USD-BRL, EUR-BRL, BTC-BRL).
@@ -100,8 +100,8 @@ API_URL = "https://economia.awesomeapi.com.br/json/last/USD-BRL,EUR-BRL,BTC-BRL,
 ## Estrutura do repositório
 
 ```
-currency-monitor/
-├── monitor_cotacoes.py
+Monitor/
+├── Monitor.py
 └── README.md
 ```
 
