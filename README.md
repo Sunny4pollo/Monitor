@@ -33,7 +33,7 @@ python --version
 ## Instalação
 
 ```bash
-git clone https://github.com/Sunny4pollo/currency-monitor.git
+git clone https://github.com/Sunny4pollo/Monitor
 cd Monitor
 ```
 
